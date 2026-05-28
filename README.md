@@ -60,47 +60,52 @@ root@resume-node:~$ sudo ./unlock_resume.sh --force
 ## Features
 
 ### Boot & Welcome
-| Feature | Description |
-|--------|-------------|
-| **Boot sequence** | Simulated shell unlock with typed logs |
-| **Progress bars** | `[SCAN]` and `[DECRYPT]` with `[100%][OK]` |
-| **Matrix drizzle** | Random binary/katakana rain effect |
-| **ASCII banner** | Centered `block` font name banner |
-| **Session HUD** | Identity, role, node, location, education, status |
-| **Role scan** | Cycles taglines → locks on `Full-Stack AI Developer` |
-| **Access granted** | Centered panel when shell is ready |
+
+| Feature            | Description                                          |
+| ------------------ | ---------------------------------------------------- |
+| **Boot sequence**  | Simulated shell unlock with typed logs               |
+| **Progress bars**  | `[SCAN]` and `[DECRYPT]` with `[100%][OK]`           |
+| **Matrix drizzle** | Random binary/katakana rain effect                   |
+| **ASCII banner**   | Centered `block` font name banner                    |
+| **Session HUD**    | Identity, role, node, location, education, status    |
+| **Role scan**      | Cycles taglines → locks on `Full-Stack AI Developer` |
+| **Access granted** | Centered panel when shell is ready                   |
 
 ### Resume Navigation
-| Feature | Description |
-|--------|-------------|
-| **Interactive menu** | Arrow keys + Enter via `inquirer` |
-| **9 sections** | About, Education, Experience, Skills, Projects, Achievements, Certifications, Interests, Contact |
-| **Section headers** | `[>] DUMP :: SECTION_NAME` terminal style |
-| **Back / Exit** | Loop menu or trigger shutdown |
+
+| Feature              | Description                                                                                      |
+| -------------------- | ------------------------------------------------------------------------------------------------ |
+| **Interactive menu** | Arrow keys + Enter via `inquirer`                                                                |
+| **9 sections**       | About, Education, Experience, Skills, Projects, Achievements, Certifications, Interests, Contact |
+| **Section headers**  | `[>] DUMP :: SECTION_NAME` terminal style                                                        |
+| **Back / Exit**      | Loop menu or trigger shutdown                                                                    |
 
 ### Styling & Colors
-| Content | Color |
-|---------|-------|
-| Experience headers (dates, role, company) | Green |
-| Experience bullets (`→`) | Cyan |
-| Project titles `[Name]` | Bright green |
-| Project descriptions | Cyan |
-| Tech skill labels (`Languages:`) | Bright green |
-| Tech list (TypeScript, React…) | Cyan |
-| About, Education, Achievements, etc. | Cyan |
-| Contact labels | Green · links cyan |
+
+| Content                                   | Color              |
+| ----------------------------------------- | ------------------ |
+| Experience headers (dates, role, company) | Green              |
+| Experience bullets (`→`)                  | Cyan               |
+| Project titles `[Name]`                   | Bright green       |
+| Project descriptions                      | Cyan               |
+| Tech skill labels (`Languages:`)          | Bright green       |
+| Tech list (TypeScript, React…)            | Cyan               |
+| About, Education, Achievements, etc.      | Cyan               |
+| Contact labels                            | Green · links cyan |
 
 ### Exit Sequence
-| Step | Description |
-|------|-------------|
-| Shutdown header | Red bordered panel |
+
+| Step             | Description                                |
+| ---------------- | ------------------------------------------ |
+| Shutdown header  | Red bordered panel                         |
 | 5 teardown tasks | SYS, NET, SEC, LOG, MEM with progress bars |
-| Farewell message | Typewriter transmission |
-| Matrix wipe | Trace purge animation |
-| Glitch flash | `SIGNAL LOST` → `CONNECTION TERMINATED` |
-| Final panel | Red bordered goodbye box |
+| Farewell message | Typewriter transmission                    |
+| Matrix wipe      | Trace purge animation                      |
+| Glitch flash     | `SIGNAL LOST` → `CONNECTION TERMINATED`    |
+| Final panel      | Red bordered goodbye box                   |
 
 ### Contact Links
+
 - **GitHub**, **LinkedIn**, **LeetCode**, **Portfolio** — clickable URLs
 - **Email** — `mailto:` link
 - **WhatsApp** — `wa.me` deep link
@@ -110,21 +115,40 @@ root@resume-node:~$ sudo ./unlock_resume.sh --force
 ## Quick Start
 
 ### Prerequisites
+
 - [Node.js](https://nodejs.org/) **v14+** (v18+ recommended)
-- npm or yarn
+- npm (comes with Node.js)
 - A terminal that supports ANSI colors (macOS Terminal, iTerm2, Windows Terminal, VS Code/Cursor integrated terminal)
 
-### Local setup
+### Run with npx (fastest — no clone)
+
+Install ya clone ki zaroorat nahi — seedha terminal se chalao:
+
+**From GitHub** (works as soon as the repo is on GitHub):
 
 ```bash
-# Clone the repo
+npx github:subhm2004/CLI-Resume
+```
+
+**From npm** (package name: `shubham0401`):
+
+```bash
+npx shubham0401
+```
+
+> Pehli baar `npx` dependencies download karega — thoda time lagega. Uske baad run turant start hoga.
+
+| Command                           | Kya chahiye                                                                         |
+| --------------------------------- | ----------------------------------------------------------------------------------- |
+| `npx github:subhm2004/CLI-Resume` | Sirf Node.js + internet — repo public honi chahiye                                  |
+| `npx shubham0401`                 | Package [npm par published](https://www.npmjs.com/package/shubham0401) honi chahiye |
+
+### Clone & run locally
+
+```bash
 git clone https://github.com/subhm2004/CLI-Resume.git
 cd CLI-Resume
-
-# Install dependencies
 npm install
-
-# Run the resume
 npm start
 ```
 
@@ -136,7 +160,7 @@ node index.js
 
 ### Global install (optional)
 
-Install as a global CLI command:
+Har baar global command se chalana ho to:
 
 ```bash
 npm install -g shubham0401
@@ -147,7 +171,7 @@ shubham0401
 
 ## Usage
 
-1. Run `npm start`
+1. Run with `npx github:subhm2004/CLI-Resume`, `npx shubham0401`, `npm start`, or `shubham0401` (global)
 2. Wait for the boot animation and welcome HUD (~6–8 seconds)
 3. Use **↑ / ↓** to select a resume section
 4. Press **Enter** to view content
@@ -155,17 +179,17 @@ shubham0401
 
 ### Available sections
 
-| Section | Contents |
-|---------|----------|
-| **About Me** | Bio, LeetCode stats, focus areas |
-| **Education** | Degree, CGPA, coursework |
-| **Professional Experience** | Internships at Jaggery Consulting & StarkSeek |
-| **Tech Skills** | Languages, frontend, backend, cloud, AI |
-| **Projects** | 7 projects with descriptions + tech stack |
-| **Achievements** | LeetCode Knight, contest rank, deployments |
-| **Certifications** | 100xDevs, Code Help DSA |
-| **Personal Interest** | CP, system design, chess, badminton |
-| **Contact Me** | GitHub, LinkedIn, LeetCode, Portfolio, WhatsApp, Email |
+| Section                     | Contents                                               |
+| --------------------------- | ------------------------------------------------------ |
+| **About Me**                | Bio, LeetCode stats, focus areas                       |
+| **Education**               | Degree, CGPA, coursework                               |
+| **Professional Experience** | Internships at Jaggery Consulting & StarkSeek          |
+| **Tech Skills**             | Languages, frontend, backend, cloud, AI                |
+| **Projects**                | 7 projects with descriptions + tech stack              |
+| **Achievements**            | LeetCode Knight, contest rank, deployments             |
+| **Certifications**          | 100xDevs, Code Help DSA                                |
+| **Personal Interest**       | CP, system design, chess, badminton                    |
+| **Contact Me**              | GitHub, LinkedIn, LeetCode, Portfolio, WhatsApp, Email |
 
 ---
 
@@ -186,13 +210,13 @@ CLI-Resume/
 
 ### File responsibilities
 
-| File | Role |
-|------|------|
-| `index.js` | Entry point, `inquirer` menu, color logic per section, contact link handling |
-| `welcome.js` | Startup: shell unlock → banner → HUD → inject → access granted |
-| `animation.js` | Post-welcome prompt; full shutdown sequence on exit |
-| `theme.js` | Shared `HACK` color palette, progress bars, HUD/border panels, glitch helpers |
-| `data/resume.json` | Structured resume data consumed by the CLI |
+| File               | Role                                                                          |
+| ------------------ | ----------------------------------------------------------------------------- |
+| `index.js`         | Entry point, `inquirer` menu, color logic per section, contact link handling  |
+| `welcome.js`       | Startup: shell unlock → banner → HUD → inject → access granted                |
+| `animation.js`     | Post-welcome prompt; full shutdown sequence on exit                           |
+| `theme.js`         | Shared `HACK` color palette, progress bars, HUD/border panels, glitch helpers |
+| `data/resume.json` | Structured resume data consumed by the CLI                                    |
 
 ---
 
@@ -222,7 +246,7 @@ All content lives in **`data/resume.json`**. Edit this file — no code changes 
 ]
 ```
 
-- Header lines use ` · ` between date and role, `@` before company
+- Header lines use `·` between date and role, `@` before company
 - Bullet lines **must** start with `  →` (two spaces + arrow) for cyan styling
 
 ### Projects format
@@ -262,26 +286,40 @@ WhatsApp auto-converts to `https://wa.me/...`. Email opens `mailto:`.
 
 ## Tech Stack
 
-| Layer | Tools |
-|-------|-------|
-| **Runtime** | Node.js |
-| **CLI input** | [inquirer](https://www.npmjs.com/package/inquirer) v6 |
-| **Styling** | [chalk](https://www.npmjs.com/package/chalk) v2 |
-| **ASCII art** | [cfonts](https://www.npmjs.com/package/cfonts) |
+| Layer         | Tools                                                            |
+| ------------- | ---------------------------------------------------------------- |
+| **Runtime**   | Node.js                                                          |
+| **CLI input** | [inquirer](https://www.npmjs.com/package/inquirer) v6            |
+| **Styling**   | [chalk](https://www.npmjs.com/package/chalk) v2                  |
+| **ASCII art** | [cfonts](https://www.npmjs.com/package/cfonts)                   |
 | **Animation** | [chalk-animation](https://www.npmjs.com/package/chalk-animation) |
-| **Links** | [terminal-link](https://www.npmjs.com/package/terminal-link) |
-| **Data** | Static JSON (`data/resume.json`) |
-| **Linting** | ESLint + eslint-plugin-node |
+| **Links**     | [terminal-link](https://www.npmjs.com/package/terminal-link)     |
+| **Data**      | Static JSON (`data/resume.json`)                                 |
+| **Linting**   | ESLint + eslint-plugin-node                                      |
 
 ---
 
-## Scripts
+## Scripts & commands
 
-| Command | Description |
-|---------|-------------|
-| `npm start` | Run the CLI resume |
-| `npm run lint` | Run ESLint on the project |
-| `npm test` | Placeholder (no tests configured) |
+| Command                           | Description                            |
+| --------------------------------- | -------------------------------------- |
+| `npx github:subhm2004/CLI-Resume` | Run from GitHub — no clone             |
+| `npx shubham0401`                 | Run from npm (after publish)           |
+| `npm start`                       | Run locally after `npm install`        |
+| `shubham0401`                     | Run after `npm install -g shubham0401` |
+| `npm run lint`                    | Run ESLint on the project              |
+| `npm test`                        | Placeholder (no tests configured)      |
+
+### Publish to npm (maintainers)
+
+`npx shubham0401` ke liye package npm par honi chahiye:
+
+```bash
+npm login
+npm publish
+```
+
+`package.json` mein `bin.shubham0401` → `index.js` already configured hai.
 
 ---
 
@@ -291,13 +329,13 @@ The app uses a custom **hacker green** palette defined in `theme.js`:
 
 ```js
 HACK = {
-  green:  "#00ff41",   // Primary terminal green
-  bright: "#39ff14",   // Bold highlights
-  dim:    "#00aa2a",   // Muted green
-  cyan:   "#00ffff",   // Descriptions / bullets
-  red:    "#ff3333",   // Shutdown / errors
-  warn:   "#ffcc00"    // Warnings
-}
+  green: "#00ff41", // Primary terminal green
+  bright: "#39ff14", // Bold highlights
+  dim: "#00aa2a", // Muted green
+  cyan: "#00ffff", // Descriptions / bullets
+  red: "#ff3333", // Shutdown / errors
+  warn: "#ffcc00", // Warnings
+};
 ```
 
 To change the theme, edit `theme.js` → `HACK` object.
@@ -307,8 +345,9 @@ To change the theme, edit `theme.js` → `HACK` object.
 ## Tips
 
 - **Best experience**: Widen your terminal to ~100+ columns for centered banner and panels
-- **Clickable links**: Work in iTerm2, VS Code/Cursor terminal, Windows Terminal — may show plain text in basic terminals
+- **Clickable links**: Work in iTerm2, VS Code terminal, Windows Terminal — may show plain text in basic terminals
 - **Faster iteration**: Edit `resume.json` and re-run `npm start` — no rebuild needed
+- **Share with recruiters**: `npx github:subhm2004/CLI-Resume` — ek command, koi setup nahi
 - **Fork it**: Replace `resume.json` content with your own profile and update `package.json` author/bin name
 
 ---
@@ -318,12 +357,12 @@ To change the theme, edit `theme.js` → `HACK` object.
 **Shubham Malik**  
 Full-Stack AI Developer · B.Tech CSE · Class of 2026
 
-| | |
-|---|---|
-| Portfolio | [shubhammalik1.vercel.app](https://shubhammalik1.vercel.app/) |
-| GitHub | [@subhm2004](https://github.com/subhm2004) |
-| LinkedIn | [shubham04012003](https://www.linkedin.com/in/shubham04012003/) |
-| LeetCode | [subhm2003](https://leetcode.com/subhm2003) |
+|           |                                                                 |
+| --------- | --------------------------------------------------------------- |
+| Portfolio | [shubhammalik1.vercel.app](https://shubhammalik1.vercel.app/)   |
+| GitHub    | [@subhm2004](https://github.com/subhm2004)                      |
+| LinkedIn  | [shubham04012003](https://www.linkedin.com/in/shubham04012003/) |
+| LeetCode  | [subhm2003](https://leetcode.com/subhm2003)                     |
 
 ---
 
