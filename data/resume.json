@@ -1,0 +1,87 @@
+{
+  "About Me": [
+    "Hi — I'm Shubham Malik, a final-year B.Tech Computer Engineering student and Full-Stack AI Developer based in Sonipat, Haryana.",
+    "I design and ship production-grade systems — scalable APIs, secure backends, and modern UIs — with measurable impact on performance and reliability.",
+    "LeetCode Knight (Top ~2% globally) with 2,000+ problems solved. I love competitive programming, system design, and building products that work beyond demos."
+  ],
+  "Education": [
+    "B.Tech in Computer Engineering — J.C. Bose University of Science & Technology (YMCA), Faridabad",
+    "Nov 2022 – Present · Class of 2026 · CGPA: 7.6 / 10",
+    "Relevant coursework: Data Structures & Algorithms, System Design, Operating Systems, DBMS, Computer Networks"
+  ],
+  "Professional Experience": [
+    "Dec 2025 – Jun 2026 · SDE Intern @ Jaggery Consulting (Gurugram, India)",
+    "  → Engineered core backend and a secure judge engine for a LeetCode-style SQL practice platform (Node.js, PostgreSQL, AWS RDS) — 500+ daily submissions with sub-200ms execution and strict query isolation.",
+    "  → Designed scalable REST APIs and integrated AWS S3 for file storage, handling high-throughput requests with sub-300ms response time via Google OAuth 2.0 authentication and rate limiting.",
+    "",
+    "Sept 2024 – Nov 2024 · SDE Intern @ StarkSeek India (Delhi, India)",
+    "  → Built a scalable multi-tier event management platform (Next.js, Node.js, MongoDB) — booking, lead capture, and real-time dashboards for 5+ high-traffic client events with sub-200ms page load latency and 40% lead conversion uplift.",
+    "  → Optimized API layers and CDN delivery — cut page load latency by 200ms and drove a 40% increase in lead conversion."
+  ],
+  "Tech Skills": [
+    "Languages: TypeScript, JavaScript, Python, C++, Java, SQL",
+    "Frontend: React, Next.js, Tailwind CSS, ShadCN UI, Framer Motion",
+    "Backend: Node.js, Express.js, Flask, Prisma, Supabase, MongoDB, PostgreSQL, Redis",
+    "Cloud & DevOps: AWS (RDS, S3), Docker, Vercel, Git/GitHub",
+    "Real-Time & AI: WebRTC, WebSockets, Socket.io, Gemini API, Groq API, Inngest"
+  ],
+  "Projects": [
+    "SysDes",
+    "  LLD/HLD drag-and-drop simulator with 30+ infrastructure components, real-time QPS propagation (1K–200K req/s), and bottleneck detection.",
+    "  Gemini AI assistant parses live canvas diagrams; 100-point scoring engine across 35 design problems.",
+    "  Tech Stack: Next.js · React Flow · TypeScript · Gemini API",
+    "",
+    "SheetSketch",
+    "  Real-time collaborative whiteboard with password-protected rooms, live cursors, in-room chat, and AI diagram generation.",
+    "  Hand-drawn Rough.js-style canvas with PNG/SVG export — built for secure multiplayer design sessions.",
+    "  Tech Stack: Liveblocks · Next.js · TypeScript · Docker",
+    "",
+    "IntellectA",
+    "  Multi-agent AI study companion — upload problem photos or ask doubts and get step-by-step LaTeX explanations.",
+    "  Smart routing to Math, Physics, Chemistry, and History specialists with sub-2s responses via Groq.",
+    "  Tech Stack: Next.js · Flask · Groq API · JWT · Google OAuth · KaTeX",
+    "",
+    "WiseWallet",
+    "  AI-powered personal finance platform with receipt scanning, automated transaction logging, and budget insights.",
+    "  Background workflows via Inngest; ArcJet-secured APIs with Prisma + Supabase for reliable money tracking.",
+    "  Tech Stack: Next.js · Supabase · Prisma · Inngest · ArcJet · Gemini API",
+    "",
+    "FlowPoint",
+    "  Workspace-first project delivery — workspaces, projects, tasks, invites, and analytics in one command center.",
+    "  JWT auth with Owner/Admin/Member RBAC; TanStack Query UI for fast, zero-install team collaboration.",
+    "  Tech Stack: React · Vite · Express · MongoDB · TanStack Query · JWT",
+    "",
+    "NexusRTC",
+    "  Fault-tolerant P2P video conferencing with a custom Node.js signaling server and WebRTC peer mesh.",
+    "  Sub-100ms latency, HD screen sharing, binary data chat, and up to 10 concurrent peers per room.",
+    "  Tech Stack: Next.js · Node.js · WebRTC · WebSockets · TypeScript",
+    "",
+    "CoreBalance",
+    "  High-performance C++ CPU simulator modeling pipelines, caches, and execution with live metrics.",
+    "  Real-time Next.js dashboard visualizes bottlenecks and throughput for interactive learning.",
+    "  Tech Stack: C++ · Next.js · TypeScript"
+  ],
+  "Achievements": [
+    "LeetCode Knight · Max rating 2012 · 2,000+ problems solved · Top ~2% globally",
+    "Global Rank 180 (Feb 2025 Weekly Contest) among 30,000+ participants",
+    "8+ production-ready projects deployed on Vercel with open-source repos on GitHub"
+  ],
+  "Certifications": [
+    "Web Development + DevOps Cohort — 100xDevs (2025)",
+    "Data Structures & Algorithms Master Course — Code Help (2023)"
+  ],
+  "Personal Interest": [
+    "Competitive Programming",
+    "System Design & Low-Latency Engineering",
+    "Chess",
+    "Badminton"
+  ],
+  "Contact Me": {
+    "GitHub": "https://github.com/subhm2004",
+    "LinkedIn": "https://www.linkedin.com/in/shubham04012003/",
+    "LeetCode": "https://leetcode.com/subhm2003",
+    "Portfolio": "https://shubhammalik1.vercel.app/",
+    "WhatsApp": "+91 8168447388",
+    "Email": "subhu04012003@gmail.com"
+  }
+}
